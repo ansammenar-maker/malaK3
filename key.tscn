@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b50pmrp5uhs07"]
+
+[ext_resource type="Script" uid="uid://buepjqe8xa3hx" path="res://key.gd" id="1_p0yg6"]
+[ext_resource type="Texture2D" uid="uid://2ccqm4mji0hs" path="res://assets/img/kay.png" id="1_up4cr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p0yg6"]
+size = Vector2(77.5, 77.5)
+
+[node name="key" type="Area2D" unique_id=287229884]
+script = ExtResource("1_p0yg6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=167675307]
+position = Vector2(7, -15)
+shape = SubResource("RectangleShape2D_p0yg6")
+
+[node name="Kay" type="Sprite2D" parent="." unique_id=1655666101]
+position = Vector2(8, -22.000008)
+scale = Vector2(0.23055555, 0.30555555)
+texture = ExtResource("1_up4cr")

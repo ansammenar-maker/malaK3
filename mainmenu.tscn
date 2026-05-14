@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c8n1vyieuuky6"]
+
+[ext_resource type="Script" uid="uid://c86uumh2350p6" path="res://mainmenu.gd" id="1_d2nv2"]
+[ext_resource type="Texture2D" uid="uid://dcrcm7ldrexhq" path="res://assets/img/background.jpeg" id="2_d2nv2"]
+
+[sub_resource type="Texture2DRD" id="Texture2DRD_igs2m"]
+
+[node name="Mainmenu" type="Node2D" unique_id=896571028]
+script = ExtResource("1_d2nv2")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1868466893]
+position = Vector2(970, 541.49994)
+scale = Vector2(1.2317709, 1.0224609)
+texture = ExtResource("2_d2nv2")
+
+[node name="start play" type="Button" parent="." unique_id=1602510360]
+offset_left = 571.0
+offset_top = 658.0
+offset_right = 1419.0
+offset_bottom = 780.0
+text = "start play"
+icon = SubResource("Texture2DRD_igs2m")
+
+[node name="quite" type="Button" parent="." unique_id=435125882]
+offset_left = 791.0
+offset_top = 815.0
+offset_right = 1275.0
+offset_bottom = 927.0
+text = "quite"
+
+[connection signal="pressed" from="start play" to="." method="_on_start_play_pressed"]
+[connection signal="pressed" from="quite" to="." method="_on_quite_pressed"]
